@@ -38,6 +38,7 @@ Current microsites include:
 | `novasbe` | NOVA School of Business & Economics |
 | `presidentes` | Presidentes da República |
 | `radiocomercial` | Rádio Comercial: 40 anos |
+| `rcaap18anos` | 18 anos do RCAAP |
 | `resawdev` | Resawdev |
 | `sapoblogs` | Sapo Blogs |
 
