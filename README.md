@@ -23,6 +23,7 @@ Current microsites include:
 | `50anos25abril` | Memórias do 25 de Abril na Internet |
 | `alentejo` | Alentejo na Internet |
 | `apimprensa` | Associação Portuguesa de Imprensa |
+| `arquivopt20anos` | Arquivo.pt 20 anos |
 | `bad50anos` | Website da BAD |
 | `bon20anos` | Comemorações do V Centenário da Primeira Circum-Navegação |
 | `ccb30anos` | CCB 30 anos |
