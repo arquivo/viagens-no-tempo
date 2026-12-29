@@ -48,7 +48,7 @@ There is no build step or dependency manager — pages are plain HTML/CSS/JS ser
 
 1. Create a new top-level directory named after the microsite.
 2. Add `index.html`, `styles.css`, and any assets it needs (each microsite bundles its own copy of fonts/images rather than sharing a common asset pool).
-3. Add an Apache alias for the new directory in `arquivo-operation` (`infrastructure-commons/group_vars/all/all.yml`, `httpd_arquivo_viagens_directories`) so it's served under `arquivo.pt/viagens-no-tempo/<microsite>`.
+3. Add an Apache alias for the new directory in `arquivo-operation` (`infrastructure-commons/group_vars/all/all.yml`, `httpd_arquivo_viagens_directories`) so it's served at `arquivo.pt/<path>`. The `path` is the public address and can differ from the directory name (e.g. `indielisboa` serves `indielisboa20anos`).
 
 ## Branches
 
